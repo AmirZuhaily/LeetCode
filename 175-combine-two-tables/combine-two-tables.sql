@@ -1,8 +1,3 @@
-SELECT
-    a.firstName,
-    a.lastName,
-    b.city,
-    b.state
-FROM Person AS a
-LEFT JOIN Address AS b
-ON a.personID = b.personID;
+select Person.firstName, Person.lastName, Address.city, Address.state
+From Person
+left join Address on Person.personId = Address.personId
